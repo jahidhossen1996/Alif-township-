@@ -1,0 +1,6 @@
+{
+  "name": "Modern Township",
+  "description": "A relaxing, unlimited sandbox city-building playground with instant construction, animals, moving trains, ships, weather effects, and offline world saving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

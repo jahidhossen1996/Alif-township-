@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Modern Township</string>
+    <string name="default_town_name">Sunlit Hollow</string>
+    <string name="mode_sandbox">Unlimited Sandbox</string>
+    <string name="mode_economy">Cozy Economy</string>
+    <string name="relax_mode_label">Relax Mode</string>
+    <string name="scenic_view_label">Scenic View</string>
+    <string name="instant_complete_all">Instant Complete All</string>
+    <string name="reset_world_title">Reset World</string>
+    <string name="export_backup_label">Export Backup</string>
+    <string name="import_backup_label">Import Backup</string>
+</resources>
